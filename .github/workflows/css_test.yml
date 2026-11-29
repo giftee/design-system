@@ -22,7 +22,7 @@ jobs:
     strategy:
       matrix:
         # Stylelint 18 requires Node.js ^22.22.2 || ^24.15.0 || >=26.0.0.
-        node-version: [22.x, 24.x, 26.x]
+        node-version: ["^22.22.2", "^24.15.0", "26.x"]
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
