@@ -22,5 +22,9 @@ PR では `Verify actions.lock` が依存関係の網羅性と参照先を検証
 追加する場合は完全なコミット SHA で固定してください。
 移動したタグなどの更新が必要な場合は、上流の変更を確認してから
 `gh actions-lock --relock` を実行します。
+`unreachable-pin`（ロック済みコミットが参照先の履歴から到達不能）の場合、
+`--relock` では復旧できません。上流の履歴を確認して参照タグを変更するか、
+変更を明示的に受け入れる場合に限り `gh actions-lock --accept-moved` を実行します。
+`--accept-moved` は自動化に組み込まないでください。
 
 詳細は [GitHub のロックファイル運用手順](https://docs.github.com/ja/enterprise-cloud@latest/actions/how-tos/secure-your-work/lock-workflow-dependencies) を参照してください。
