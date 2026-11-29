@@ -40,6 +40,12 @@
     {
       "matchManagers": ["npm"],
       "minimumReleaseAge": "7 days"
+    },
+    {
+      "description": "GitHub Actions は actions.lock 対応の Dependabot で更新する",
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["action", "workflow"],
+      "enabled": false
     }
   ],
   "lockFileMaintenance": {
