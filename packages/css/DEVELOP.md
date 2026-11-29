@@ -5,6 +5,9 @@
 
 ## セットアップ
 
+CSS の lint / format に使う Stylelint 18 は Node.js `^22.22.2 || ^24.15.0 || >=26.0.0` が必要です。
+開発には Node.js v24 系の最新を推奨します。
+
 ```bash
 $ pnpm install
 ```
