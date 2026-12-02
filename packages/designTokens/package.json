@@ -39,7 +39,7 @@
     "prettier": "^3.10.1"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.20.2"
   },
   "dependencies": {
     "style-dictionary": "^5.8.0"
