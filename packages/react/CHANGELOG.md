@@ -1,5 +1,11 @@
 # @giftee/abukuma-react
 
+## 5.0.2
+
+### Patch Changes
+
+- [#1410](https://github.com/giftee/design-system/pull/1410) [`41c949d`](https://github.com/giftee/design-system/commit/41c949def6e90c9d4a09f3b5729bd4e1b96f4623) Thanks [@egurinko](https://github.com/egurinko)! - 依存パッケージの脆弱性対応（Dependabot alert）として、`cross-spawn`・`ws` の override バージョンを更新
+
 ## 5.0.1
 
 ### Patch Changes
