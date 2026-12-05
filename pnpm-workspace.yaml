@@ -13,7 +13,7 @@ overrides:
   # Dependabot alert #55 (glob >= 9.0.0, <= 14.0.1)
   glob@13: ^14.0.6
   # Dependabot alert #56 (minimatch < 11.0.1)
-  minimatch@10: ^11.0.9
+  minimatch@10: ^11.0.10
   # Dependabot alert #59 (cross-spawn >= 7.0.0, < 7.1.0)
   cross-spawn@7: ^7.1.0
   # Dependabot alert #60 (ws >= 8.0.0, < 8.23.0)
