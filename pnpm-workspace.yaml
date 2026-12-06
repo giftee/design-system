@@ -17,7 +17,7 @@ overrides:
   # Dependabot alert #59 (cross-spawn >= 7.0.0, < 7.1.0)
   cross-spawn@7: ^7.1.0
   # Dependabot alert #60 (ws >= 8.0.0, < 8.23.0)
-  ws@8: ^8.23.0
+  ws@8: ^8.23.1
 
 # pnpm 12 では .npmrc の認証・レジストリ以外の設定を読み込まないため、ここで設定する
 autoInstallPeers: true
