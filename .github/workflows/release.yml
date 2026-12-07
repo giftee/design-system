@@ -23,7 +23,7 @@ jobs:
       - run: npm install -g corepack@latest
       - run: corepack enable
       - name: Set up node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: "26.13.0"
           cache: pnpm
