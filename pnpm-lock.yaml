@@ -300,7 +300,7 @@ importers:
         specifier: workspace:^
         version: link:../css
       '@markuplint/jsx-parser':
-        specifier: ^5.6.1
+        specifier: ^5.8.0
         version: 5.8.0(typescript@5.9.3)
       '@markuplint/react-spec':
         specifier: ^5.6.1
