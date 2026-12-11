@@ -260,7 +260,7 @@ importers:
         specifier: 10.6.9
         version: 10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
       stylelint:
-        specifier: ^18.1.0
+        specifier: ^18.2.0
         version: 18.2.0
       stylelint-config-standard-scss:
         specifier: ^18.0.0
