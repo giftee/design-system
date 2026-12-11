@@ -1,5 +1,11 @@
 # @giftee/abukuma-react
 
+## 5.0.3
+
+### Patch Changes
+
+- [#1427](https://github.com/giftee/design-system/pull/1427) [`6b5468b`](https://github.com/giftee/design-system/commit/6b5468b5fb86782844f8261849a58b8bfb0fdb88) Thanks [@renovate](https://github.com/apps/renovate)! - 開発時依存の `cross-spawn` の override バージョンを v8 に更新（公開パッケージの実行時の挙動に変更なし）
+
 ## 5.0.2
 
 ### Patch Changes
