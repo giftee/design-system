@@ -183,7 +183,7 @@ settings:
 
 overrides:
   esbuild: ^0.28.2
-  glob@13: ^14.0.6
+  glob@13: ^15.0.0
   minimatch@10: ^11.0.10
   cross-spawn@7: ^8.0.0
   ws@8: ^8.23.1
@@ -2715,6 +2715,10 @@ packages:
     resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
     engines: {node: 18 || 20 || >=22}
 
+  glob@15.0.2:
+    resolution: {integrity: sha512-/1BMdVXr0J+N1dQKcx8Nj7gHaJxXNAGwlqzrXigELQiILxcVpA40s7UhFB42DBafzHnqOZTPJ955/Gf308xKjA==}
+    engines: {node: 20 || >=22}
+
   global-modules@1.0.0:
     resolution: {integrity: sha512-sKzpEkf11GpOFuw0Zzjzmt4B4UZwjOcG757PPvrfhxcLFbq0wpsgpOqxpxtxFiCG4DtG93M6XRVbF2oGdev7bg==}
     engines: {node: '>=0.10.0'}
@@ -3536,6 +3540,10 @@ packages:
   path-scurry@3.0.3:
     resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
+
+  path-scurry@4.1.1:
+    resolution: {integrity: sha512-OUNyapo6VSWqXnt5z4+jhcd6/f8wYPXsxSPPkZXCI6fNHj+2AQk4wmc1KzDMVTKdSMNFjUbTOQGam3WNMIQ+LQ==}
+    engines: {node: 20 || >=22}
 
   path-unified@0.2.0:
     resolution: {integrity: sha512-MNKqvrKbbbb5p7XHXV6ZAsf/1f/yJQa13S/fcX0uua8ew58Tgc6jXV+16JyAbnR/clgCH+euKDxrF2STxMHdrg==}
@@ -4595,7 +4603,7 @@ snapshots:
     dependencies:
       buffer: 6.0.3
       events: 3.3.0
-      glob: 14.0.8
+      glob: 15.0.2
       path: 0.12.7
       stream: 0.0.3
       string_decoder: 1.4.0
@@ -4962,7 +4970,7 @@ snapshots:
 
   '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(typescript@5.9.3)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.108.2)(yaml@2.9.1))':
     dependencies:
-      glob: 14.0.8
+      glob: 15.0.2
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
       vite: 8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.108.2)(yaml@2.9.1)
     optionalDependencies:
@@ -6863,6 +6871,11 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.3
 
+  glob@15.0.2:
+    dependencies:
+      minimatch: 11.0.10
+      path-scurry: 4.1.1
+
   global-modules@1.0.0:
     dependencies:
       global-prefix: 1.0.2
@@ -7890,6 +7903,8 @@ snapshots:
     dependencies:
       lru-cache: 11.5.4
       minipass: 7.1.3
+
+  path-scurry@4.1.1: {}
 
   path-unified@0.2.0: {}
 
