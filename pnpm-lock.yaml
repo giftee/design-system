@@ -336,7 +336,7 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@5.9.3)
       '@vitejs/plugin-react':
-        specifier: ^6.3.0
+        specifier: ^6.3.1
         version: 6.3.1(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(sass@1.108.2)(yaml@2.9.1))
       dialog-polyfill:
         specifier: ^0.5.6
