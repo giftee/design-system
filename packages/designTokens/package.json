@@ -1,6 +1,6 @@
 {
   "name": "@giftee/abukuma-design-tokens",
-  "version": "4.0.2",
+  "version": "4.0.3",
   "license": "MIT",
   "description": "Design Tokens of Giftee Design System",
   "type": "module",
