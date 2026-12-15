@@ -303,8 +303,8 @@ importers:
         specifier: ^5.8.0
         version: 5.8.0(typescript@5.9.3)
       '@markuplint/react-spec':
-        specifier: ^5.6.1
-        version: 5.8.0
+        specifier: ^5.9.0
+        version: 5.9.0
       '@storybook/addon-a11y':
         specifier: 11.0.3
         version: 11.0.3(storybook@11.0.3(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
@@ -1068,8 +1068,8 @@ packages:
     resolution: {integrity: sha512-1vegLG/AP4/gESF4ZnfFmATvTiT/kSxB2cHZvnD/9i9Q2m5O6dwIcS+aOeeQznBxK4ILD9cO3UFf802XEM7HYQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/react-spec@5.8.0':
-    resolution: {integrity: sha512-XNT+EdciK62zAKXn9D4c5GvAB6lycuJRQs2t/rV04p/UjH6Z1F6qGkskCvfucVv42BHOa6p5M9r+hSA69sAaQQ==}
+  '@markuplint/react-spec@5.9.0':
+    resolution: {integrity: sha512-veUZR3eOdcsxFVRORj4esLub7WOMVd4U9wVVU6hX2PRqftPKsCymgWXboYdzPfYNGqk7EzkiFeWuEeCqdlX6jg==}
     engines: {node: '>=24'}
 
   '@markuplint/rules@5.9.0':
@@ -4985,9 +4985,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/react-spec@5.8.0':
+  '@markuplint/react-spec@5.9.0':
     dependencies:
-      '@markuplint/ml-spec': 5.8.0
+      '@markuplint/ml-spec': 5.9.0
     transitivePeerDependencies:
       - supports-color
 
