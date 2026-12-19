@@ -16,7 +16,7 @@
     "build-storybook": "storybook build"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.7",
     "@storybook/addon-a11y": "11.0.3",
     "@storybook/addon-docs": "11.0.3",
     "@storybook/html-vite": "11.0.3",
