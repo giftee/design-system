@@ -184,7 +184,7 @@ settings:
 overrides:
   esbuild: ^0.28.2
   glob@13: ^15.0.0
-  minimatch@10: ^11.0.10
+  minimatch@10: ^11.0.19
   cross-spawn@7: ^8.0.0
   ws@8: ^8.23.1
 
