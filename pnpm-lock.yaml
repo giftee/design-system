@@ -303,8 +303,8 @@ importers:
         specifier: ^5.8.0
         version: 5.8.0(typescript@5.9.3)
       '@markuplint/react-spec':
-        specifier: ^5.6.1
-        version: 5.8.0
+        specifier: ^5.11.0
+        version: 5.11.0
       '@storybook/addon-a11y':
         specifier: 11.0.3
         version: 11.0.3(storybook@11.0.3(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
@@ -1040,6 +1040,10 @@ packages:
     resolution: {integrity: sha512-kZzC5L0fzALp64vutiE7xCLXSevKDMUGh4qkR3cI0pMhyX6q4YtZHdg1wHDm5yHHZ5r7BPfuLyk4hvkgnO/rgg==}
     engines: {node: '>=24'}
 
+  '@markuplint/ml-ast@5.10.0':
+    resolution: {integrity: sha512-6zW710H1gfmpDCuxz9+FYGD8SoXPk7Bf3yHPfkXsNxZxxXE9s5nGn2gUrCtKZSdHQJbQpNeRmz/D+WZiZJS0QQ==}
+    engines: {node: '>=24'}
+
   '@markuplint/ml-ast@5.7.0':
     resolution: {integrity: sha512-Do7qfwUURBICZ6NcD3BDdV5HdMNHt16ZJYy3suarby/Us6K/6MSxLlhmIEAIkzOl4G5Xi5fvSNPx41Z3bavZqA==}
     engines: {node: '>=24'}
@@ -1050,6 +1054,10 @@ packages:
 
   '@markuplint/ml-core@5.9.0':
     resolution: {integrity: sha512-WsDUOLir2HWRcCWONl0/xCRCFBJSaTXFL9cUGNnz1uDnfPz2L/JjdipGsxoxyxaa4TiTR6S0diD/BSk3nn7fjQ==}
+    engines: {node: '>=24'}
+
+  '@markuplint/ml-spec@5.11.0':
+    resolution: {integrity: sha512-D0GSItXmdZAfrJOMCV46Gx3kOl8w4rWX4qyCfQ7WC94eK20bRyDCYhy2BD9bU3/T8FFCz6z2NZlDx7VZLKIl8w==}
     engines: {node: '>=24'}
 
   '@markuplint/ml-spec@5.8.0':
@@ -1068,8 +1076,8 @@ packages:
     resolution: {integrity: sha512-1vegLG/AP4/gESF4ZnfFmATvTiT/kSxB2cHZvnD/9i9Q2m5O6dwIcS+aOeeQznBxK4ILD9cO3UFf802XEM7HYQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/react-spec@5.8.0':
-    resolution: {integrity: sha512-XNT+EdciK62zAKXn9D4c5GvAB6lycuJRQs2t/rV04p/UjH6Z1F6qGkskCvfucVv42BHOa6p5M9r+hSA69sAaQQ==}
+  '@markuplint/react-spec@5.11.0':
+    resolution: {integrity: sha512-dO8pDppy652qiV8P6/bXqqcTtyWOlRVyk/7d00rwpB9u9dhwYA45mWrUdCcYuGKmxWu/Ribh6E02o861KcrgXA==}
     engines: {node: '>=24'}
 
   '@markuplint/rules@5.9.0':
@@ -1086,6 +1094,10 @@ packages:
 
   '@markuplint/shared@5.9.0':
     resolution: {integrity: sha512-c/WypikV5ukE5IyOy8DtfeAV7jDhOU30Yeq3j9i/QMSZe2p+0nb6i1OmbyBGhbMWQoAx//EeY9Kk0zktLZ59uA==}
+    engines: {node: '>=24'}
+
+  '@markuplint/types@5.11.0':
+    resolution: {integrity: sha512-Cl1vO8IO3v8l2zYUTKUvJqKmEMPIzIfQDKyS1fPu8LIGdOMHC59SDCE81ZH1gj2CTiMW2/G1UKO/iWtc/uZb8Q==}
     engines: {node: '>=24'}
 
   '@markuplint/types@5.7.0':
@@ -4907,6 +4919,8 @@ snapshots:
       - supports-color
       - typescript
 
+  '@markuplint/ml-ast@5.10.0': {}
+
   '@markuplint/ml-ast@5.7.0': {}
 
   '@markuplint/ml-config@5.9.0':
@@ -4936,6 +4950,16 @@ snapshots:
       '@markuplint/shared': 5.9.0
       '@types/debug': 4.1.13
       debug: 4.4.3
+      is-plain-object: 5.1.0
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@markuplint/ml-spec@5.11.0':
+    dependencies:
+      '@markuplint/ml-ast': 5.10.0
+      '@markuplint/shared': 5.9.0
+      '@markuplint/types': 5.11.0
       is-plain-object: 5.1.0
       type-fest: 6.0.3
     transitivePeerDependencies:
@@ -4985,9 +5009,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/react-spec@5.8.0':
+  '@markuplint/react-spec@5.11.0':
     dependencies:
-      '@markuplint/ml-spec': 5.8.0
+      '@markuplint/ml-spec': 5.11.0
     transitivePeerDependencies:
       - supports-color
 
@@ -5029,6 +5053,21 @@ snapshots:
   '@markuplint/shared@5.9.0':
     dependencies:
       html-entities: 2.6.0
+
+  '@markuplint/types@5.11.0':
+    dependencies:
+      '@markuplint/shared': 5.9.0
+      '@types/css-tree': 3.2.0
+      '@types/debug': 4.1.13
+      bcp-47: 2.1.2
+      css-tree: 3.2.1
+      debug: 4.4.3
+      language-subtag-registry: 0.4.2
+      leven: 4.1.0
+      type-fest: 6.0.3
+      whatwg-mimetype: 5.0.0
+    transitivePeerDependencies:
+      - supports-color
 
   '@markuplint/types@5.7.0':
     dependencies:
