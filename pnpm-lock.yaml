@@ -251,7 +251,7 @@ importers:
         specifier: ^7.3.0
         version: 7.3.0(rolldown@1.3.4)
       sass:
-        specifier: ^2.2.0
+        specifier: ^2.3.0
         version: 2.3.0
       storybook:
         specifier: 11.1.0
